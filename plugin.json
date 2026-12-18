@@ -1,0 +1,17 @@
+{
+  "name": "uxd-design-tokens-3tier-system",
+  "displayName": "Three-Tier Design Token Architecture (Primitive, Semantic, Component) (Kiến trúc Design Token 3 tầng (Primitive, Semantic, Component))",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-design-tokens-3tier-system",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Three-Tier Design Token Architecture (Primitive, Semantic, Component) | Kiến trúc Design Token 3 tầng (Primitive, Semantic, Component) - Thiết kế, cấu trúc và kiểm toán hệ thống Design",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-design-tokens-3tier-system (Kiến trúc Design Token 3 tầng (Primitive, Semantic, Component)) to my current task",
+    "Validate inputs and checklist for uxd-design-tokens-3tier-system"
+  ]
+}
